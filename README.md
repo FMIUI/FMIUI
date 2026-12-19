@@ -6,8 +6,8 @@
 <img src="https://img.shields.io/badge/SoC-Dimensity%207300%20Ultra%20(MT6878)-203a43?style=for-the-badge&logo=mediatek&logoColor=white"/>
 <img src="https://img.shields.io/badge/Android-17-3ddc84?style=for-the-badge&logo=android&logoColor=white"/>
 
-<p><b>Sole maintainer of the Xiaomi malachite device tree.</b><br/>
-Stock-grade hardware support, ported and tuned one commit at a time.</p>
+<p><b>Keeping the Xiaomi malachite device tree going.</b><br/>
+Stock-grade hardware support, ported and tuned one commit at a time,<br/>on top of the work of everyone who built this tree before.</p>
 
 </div>
 
@@ -62,9 +62,30 @@ Stock-grade hardware support, ported and tuned one commit at a time.</p>
 
 ---
 
+### 🙏 Credits
+
+This tree exists because of the people who built it. Their history is kept in every repo here.
+
+| | Maintainer | Work on malachite |
+|:--:|:--|:--|
+| <img src="https://github.com/claxten10.png" width="40"/> | **[Claxten](https://github.com/claxten10)** | Started the device tree in 2025 (initial skeleton, bring-up) and the kernel |
+| <img src="https://github.com/noamtu123.png" width="40"/> | **[Noam](https://github.com/noamtu123)** | Led [malachite-project](https://github.com/malachite-project): Android 17 bring-up, vendor, Dolby, thermal, audio, fingerprint, LineageOS / crDroid / Evolution X ports |
+| <img src="https://github.com/cmdr-chara.png" width="40"/> | **[Commander Chara](https://github.com/cmdr-chara)** | Kernel and hardware fixes, charger and init repairs, OS3 Xiaomi Camera integration |
+| <img src="https://github.com/ArianK16a.png" width="40"/> | **[Arian](https://github.com/ArianK16a)** | Bring-up: udfps, camera blobs, sepolicy |
+| <img src="https://github.com/Mashopy.png" width="40"/> | **[Elias Gheeraert (Mashopy)](https://github.com/Mashopy)** | Bring-up: init, performance, sepolicy; MediaTek sepolicy_vndr |
+| <img src="https://github.com/bengris32.png" width="40"/> | **[Ben (bengris32)](https://github.com/bengris32)** | Bring-up: audio, overlays |
+| <img src="https://github.com/rio004.png" width="40"/> | **[Riyon (rio004)](https://github.com/rio004)** | MiTEE / sepolicy, camera |
+| <img src="https://github.com/puhboo.png" width="40"/> | **[puhbu](https://github.com/puhboo)** | PixelOS bring-up, AOD and auto-brightness work |
+| <img src="https://github.com/FMIUI.png" width="40"/> | **[Zoro (FMIUI)](https://github.com/FMIUI)** | Shinkai, haptics, AOD and fingerprint, ROM ports, current upkeep |
+
+Also: [mt6878-devs](https://github.com/mt6878-devs), and the LineageOS reviewers who shaped the tree:
+[LuK1337](https://github.com/luk1337), [Bruno Martins](https://github.com/bgcngm), [Michael Bestas](https://github.com/mikeNG), [Demon000](https://github.com/Demon000) and many more listed in the commit history.
+
+---
+
 <div align="center">
 
-<sub>Built with ☕ for malachite · Credits to LineageOS, MediaTek-common work and the malachite-project contributors whose work lives on here.</sub>
+<sub>Built with ☕ for malachite · thanks to LineageOS and every contributor above.</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:2c5364,100:0f2027" width="100%"/>
 
